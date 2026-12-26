@@ -4,7 +4,10 @@ import time
 import requests
 import subprocess
 from picamera2 import Picamera2
-from eye_animations import init_displays, show_emotion, blink, clear_screens, cleanup as cleanup_displays
+import sys
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+sys.path += [os.path.join(ROOT, "eye_animation"), os.path.join(ROOT, "vibration")]
+from eye_animation import init_displays, show_emotion, blink, clear_screens, cleanup as cleanup_displays
 from vibration import vibrate, cleanup as cleanup_vibration
 
 # ── CONFIGURATION ─────────────────────────────────────────────────────────────

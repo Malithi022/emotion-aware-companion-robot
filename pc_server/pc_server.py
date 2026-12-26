@@ -16,7 +16,7 @@ from deepface import DeepFace
 from openai import OpenAI
 
 # ── CONFIGURATION ─────────────────────────────────────────────────────────────
-OPENAI_API_KEY = "paste-your-api-key-here"
+OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY")
 WHISPER_MODEL  = "base"
 PORT           = 5000
 
